@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pedidos</title>
-    <link rel="stylesheet"
-    href="css/style.css">
-    <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
@@ -23,107 +21,154 @@
 
     <main>
         <div class="container my-4">
-            <form class="col-12 col-md-8 mx-auto"></form>
-            <div class="mb-3">
-                <p><label for="nome" class="form-label">1.Nome:</label><br>
-                <input type="text" class="form-control" id="nome" name="nome" required minlength="3" placeholder="Digite seu nome completo"></p>
-            <p><label for="cpf" class="form-label">2.CPF:</label><br>
-            <input type="text" class="form-control" id="cpf" name="cpf" required minlength="11" maxlength="11" placeholder="000.000.000-00"></p>
+            <form id="form-pedido" class="col-12 col-md-10 mx-auto" novalidate>
+                <div class="row g-3">
 
-            <p><label for="email" class="form-label">3.Email:</label><br>
-            <input type="email" class="form-control" id="email" name="email" required placeholder="email@exemplo.com"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nome" name="nome" required minlength="3" placeholder="Digite seu nome completo">
+                    </div>
 
-            <p><label for="idade" class="form-label">4.Idade:</label><br>
-            <input type="number" class="form-control" id="idade" name="idade" required min="10" placeholder="Digite sua idade"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="cpf" class="form-label">CPF</label>
+                        <input type="text" class="form-control" id="cpf" name="cpf" required pattern="\d{11}" maxlength="11" inputmode="numeric" placeholder="Somente números (11 dígitos)">
+                    </div>
 
-            <p><label for="telefone" class="form-label">5.Telefone:</label><br>
-            <input type="tel" class="form-control" id="telefone" name="telefone" required placeholder="(81) 99999-9999"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" required placeholder="email@exemplo.com">
+                    </div>
 
-            <p><label for="telefone_alternativo" class="form-label">6.Telefone Alternativo:</label><br>
-            <input type="tel" class="form-control" id="telefone_alternativo" name="telefone_alternativo" placeholder="(81) 99999-9999"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="idade" class="form-label">Idade</label>
+                        <input type="number" class="form-control" id="idade" name="idade" required min="10" placeholder="Digite sua idade">
+                    </div>
 
-            <p><label for="sexo" class="form-label">7.Sexo:</label><br>
-            <select class="form-select" id="sexo" name="sexo" required>
-                <option value="">Selecione</option>
-                <option value="masculino">Masculino</option>
-                <option value="feminino">Feminino</option>
-                <option value="outro">Outro</option>
-            </select></p>
+                    <div class="col-12 col-md-6">
+                        <label for="telefone" class="form-label">Telefone</label>
+                        <input type="tel" class="form-control" id="telefone" name="telefone" required placeholder="(81) 99999-9999">
+                    </div>
 
-            <p><label for="data_nascimento" class="form-label">8.Data de Nascimento:</label><br>
-            <input type="date" class="form-control" id="data_nascimento" name="data_nascimento" required></p>
+                    <div class="col-12 col-md-6">
+                        <label for="telefone_alternativo" class="form-label">Telefone alternativo</label>
+                        <input type="tel" class="form-control" id="telefone_alternativo" name="telefone_alternativo" placeholder="(opcional)">
+                    </div>
 
-            <p><label for="endereco" class="form-label">9.Endereço:</label><br>
-            <input type="text" class="form-control" id="endereco" name="endereco" required placeholder="Digite seu endereço"></p>
-            
-            <p><label for="estado" class="form-label">10.Estado:</label><br>
-            <input type="text" class="form-control" id="estado" name="estado" required placeholder="Digite o nome do seu estado"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="sexo" class="form-label">Sexo</label>
+                        <select class="form-select" id="sexo" name="sexo" required>
+                            <option value="">Selecione</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="feminino">Feminino</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
 
-            <p><label for="pais" class="form-label">11.País:</label><br>
-            <input type="text" class="form-control" id="pais" name="pais" required placeholder="Digite o nome do seu país"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="data_nascimento" class="form-label">Data de nascimento</label>
+                        <input type="date" class="form-control" id="data_nascimento" name="data_nascimento" required>
+                    </div>
 
-            <p><label for="rua" class="form-label">12.Rua:</label><br>
-            <input type="text" class="form-control" id="rua" name="rua" required placeholder="Digite o nome da sua rua"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="pais" class="form-label">País</label>
+                        <input type="text" class="form-control" id="pais" name="pais" required placeholder="Digite o nome do seu país">
+                    </div>
 
-            <p><label for="numero" class="form-label">13.Número:</label><br>
-            <input type="text" class="form-control" id="numero" name="numero" required placeholder="Digite o número da sua residência"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="estado" class="form-label">Estado</label>
+                        <input type="text" class="form-control" id="estado" name="estado" required placeholder="Digite o nome do seu estado">
+                    </div>
 
-            <p><label for="complemento" class="form-label">14.Complemento:</label><br>
-            <input type="text" class="form-control" id="complemento" name="complemento" placeholder="(opcional)"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="endereco" class="form-label">Bairro / Endereço</label>
+                        <input type="text" class="form-control" id="endereco" name="endereco" required placeholder="Digite seu bairro ou endereço">
+                    </div>
 
-            <p><label for="lugar" class="form-label">15.Lugar:</label><br>
-            <select class="form-select" id="lugar" name="lugar" required>
-                <option value="">Selecione</option>
-                <option value="casa">Casa</option>
-                <option value="apartamento">Apartamento</option>
-            </select></p>
+                    <div class="col-12 col-md-6">
+                        <label for="rua" class="form-label">Rua</label>
+                        <input type="text" class="form-control" id="rua" name="rua" required placeholder="Digite o nome da sua rua">
+                    </div>
 
-            <p><label for="pedido" class="form-label">16.Seu Pedido:</label><br>
-            <select class="form-select" id="pedido" name="pedido" required>
-                <option value="">Selecione um item</option>
-                <option value="hamburguer">Hambúrguer da Casa</option>
-                <option value="pizza">Pizza Marguerita</option>
-                <option value="batata-frita">Batata Frita</option>
-                <option value="refrigerante">Refrigerante 350ml</option>
-            </select></p>
+                    <div class="col-12 col-md-6">
+                        <label for="numero" class="form-label">Número</label>
+                        <input type="text" class="form-control" id="numero" name="numero" required placeholder="Número da residência">
+                    </div>
 
-            <p><label for="alergico" class="form-label">17. Você é alergico a algum ingrediente?</label><br>
-            <select class="form-select" id="alergico" name="alergico" required>
-                <option value="">Selecione</option>
-                <option value="sim">Sim</option>
-                <option value="nao">Não</option>
-            </select></p>
-            
-            <p><label for="sim" class="form-label">18. Se sim, informe quais:</label></p>
-            <input type="text" class="form-control" id="sim" name="sim" placeholder="(opcional)"></p>
+                    <div class="col-12 col-md-6">
+                        <label for="complemento" class="form-label">Complemento</label>
+                        <input type="text" class="form-control" id="complemento" name="complemento" placeholder="(opcional)">
+                    </div>
 
-            <p><label for="observacao" class="form-label">19.Observações do pedido:</label></p>
-            <textarea class="form-control" id="observacao" name="observacao" rows="4" placeholder="(opcional)"></textarea></p>
+                    <div class="col-12 col-md-6">
+                        <label for="lugar" class="form-label">Lugar</label>
+                        <select class="form-select" id="lugar" name="lugar" required>
+                            <option value="">Selecione</option>
+                            <option value="casa">Casa</option>
+                            <option value="apartamento">Apartamento</option>
+                        </select>
+                    </div>
 
-            <p><label for="pagamento" class="form-label">20. Forma de pagamento:</label><br>
-            <select class="form-select" id="pagamento" name="pagamento" required>
-                <option value="">Selecione</option>
-                <option value="pix">Pix</option>
-                <option value="cartao-credito">Cartão de Crédito</option>
-                <option value="cartao-debito">Cartão de Débito</option>
-                <option value="ticket-alimentacao">Ticket Alimentação</option>
-                <option value="dinheiro">Dinheiro</option>
-            </select></p>
+                    <div class="col-12 col-md-6">
+                        <label for="pedido" class="form-label">Seu pedido</label>
+                        <select class="form-select" id="pedido" name="pedido" required>
+                            <option value="">Selecione um item</option>
+                            <option value="hamburguer">Hambúrguer da Casa</option>
+                            <option value="pizza">Pizza Marguerita</option>
+                            <option value="batata-frita">Batata Frita</option>
+                            <option value="refrigerante">Refrigerante 350ml</option>
+                        </select>
+                    </div>
 
-            <button type="submit">Enviar Pedido</button>
-            </div>
-        </form>
+                    <div class="col-12 col-md-6">
+                        <label for="alergico" class="form-label">Você é alérgico a algum ingrediente?</label>
+                        <select class="form-select" id="alergico" name="alergico" required>
+                            <option value="">Selecione</option>
+                            <option value="sim">Sim</option>
+                            <option value="nao">Não</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label for="alergia_quais" class="form-label">Se sim, informe quais</label>
+                        <input type="text" class="form-control" id="alergia_quais" name="alergia_quais" placeholder="Só se você for alérgico" disabled>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <label for="pagamento" class="form-label">Forma de pagamento</label>
+                        <select class="form-select" id="pagamento" name="pagamento" required>
+                            <option value="">Selecione</option>
+                            <option value="pix">Pix</option>
+                            <option value="cartao-credito">Cartão de Crédito</option>
+                            <option value="cartao-debito">Cartão de Débito</option>
+                            <option value="ticket-alimentacao">Ticket Alimentação</option>
+                            <option value="dinheiro">Dinheiro</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="observacao" class="form-label">Observações do pedido</label>
+                        <textarea class="form-control" id="observacao" name="observacao" rows="4" placeholder="(opcional)"></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+                    </div>
+
+                </div>
+            </form>
+        </div>
     </main>
+
+    <section>
+        <p class="mb-0">Aceitamos Pix, Cartão de Crédito, Débito, Ticket Alimentação e Dinheiro!</p>
+    </section>
 
     <footer>
         <p>&copy; Lanchonete desde 2026. Todos os direitos reservados.</p>
-        <p>alguma dúvida? entre em contato com a nossa equipe, envie uma mensagem no whatsapp pelo número (81) 99999-9999.</p>
+        <p>Alguma dúvida? Entre em contato com a nossa equipe, envie uma mensagem no WhatsApp pelo número (81) 99999-9999.</p>
     </footer>
-    <script
-    src="script.js">
-    </script>
-    <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
-    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
