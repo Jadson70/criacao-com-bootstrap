@@ -1,0 +1,40 @@
+:root {
+--azul: #164092;
+--laranja: #e8490f;
+}
+header {
+background: var(--azul);
+color: #ffffff;
+padding: 20px;
+}
+h2 {
+color: #ffffff;
+}
+nav a {
+color: #ffffff;
+text-decoration: none;
+font-weight: bold;
+margin-right: 16px;
+}
+nav a:hover {
+text-decoration: underline;
+}
+.botao {
+background: #c04113;
+color: #ffffff;
+padding: 10px 18px;
+border-radius: 8px;
+text-decoration: none;
+}
+button {
+margin-top: 16px;
+background: #164092;
+color: #fffefe;
+border: 0;
+padding: 10px 18px;
+border-radius: 8px;
+cursor: pointer;
+}
+button:hover {
+background: #a33030;
+}
