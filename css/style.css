@@ -1,40 +1,55 @@
 :root {
---azul: #164092;
---laranja: #e8490f;
+    --azul: #164092;
+    --laranja: #e8490f;
+}
+body {
+    background: #f8f9fa;
 }
 header {
-background: var(--azul);
-color: #ffffff;
-padding: 20px;
+    background: var(--azul);
+    color: #ffffff;
+    padding: 20px;
 }
-h2 {
-color: #ffffff;
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0;
+    margin: 12px 0 0;
 }
 nav a {
-color: #ffffff;
-text-decoration: none;
-font-weight: bold;
-margin-right: 16px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
 }
 nav a:hover {
-text-decoration: underline;
+    text-decoration: underline;
 }
-.botao {
-background: #c04113;
-color: #ffffff;
-padding: 10px 18px;
-border-radius: 8px;
-text-decoration: none;
+main h2 {
+    color: var(--azul);
 }
-button {
-margin-top: 16px;
-background: #164092;
-color: #fffefe;
-border: 0;
-padding: 10px 18px;
-border-radius: 8px;
-cursor: pointer;
+section {
+    background: var(--laranja);
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
 }
-button:hover {
-background: #a33030;
+section a {
+    color: #ffffff;
+    font-weight: bold;
+}
+footer {
+    background: var(--azul);
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
+}
+.btn-primary {
+    --bs-btn-bg: var(--laranja);
+    --bs-btn-border-color: var(--laranja);
+    --bs-btn-hover-bg: #c13c0b;
+    --bs-btn-hover-border-color: #c13c0b;
+    --bs-btn-active-bg: #c13c0b;
+    --bs-btn-active-border-color: #c13c0b;
 }
